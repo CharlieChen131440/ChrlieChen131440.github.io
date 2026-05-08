@@ -1,18 +1,122 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
-    <title>我的简历</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>陈李芸枫 - 个人简历</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 900px; margin: 0 auto; padding: 40px 20px; background-color: #f4f7f9; }
+        .resume-card { background: white; padding: 40px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); border-radius: 8px; }
+        header { border-bottom: 2px solid #2c3e50; padding-bottom: 20px; margin-bottom: 30px; text-align: center; }
+        h1 { margin: 0; color: #2c3e50; font-size: 2.5em; }
+        .contact { margin-top: 10px; color: #666; font-size: 0.9em; }
+        h2 { border-left: 5px solid #2c3e50; padding-left: 15px; margin-top: 30px; color: #2c3e50; text-transform: uppercase; font-size: 1.2em; border-bottom: 1px solid #eee; padding-bottom: 5px; }
+        .item { margin-bottom: 20px; }
+        .item-header { display: flex; justify-content: space-between; font-weight: bold; color: #444; }
+        .item-sub { display: flex; justify-content: space-between; font-style: italic; color: #666; margin-bottom: 5px; }
+        ul { padding-left: 20px; margin: 5px 0; }
+        li { margin-bottom: 5px; font-size: 0.95em; }
+        .skills-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        .tag { background: #eef2f7; padding: 2px 8px; border-radius: 4px; font-size: 0.85em; color: #4a69bd; font-weight: bold; }
+        @media (max-width: 600px) { .item-header, .item-sub { flex-direction: column; } .skills-grid { grid-template-columns: 1fr; } }
+    </style>
 </head>
 <body>
-    <h1>李云峰 (Liyunfeng Chen)</h1>
-    <p>你好！这是我的个人简历主页。</p>
-    <h2>教育背景</h2>
-    <p>你的大学名称 - 专业</p>
-    <h2>技能专长</h2>
-    <ul>
-        <li>编程语言：Python, JavaScript</li>
-        <li>工具：Git, Docker</li>
-    </ul>
+
+<div class="resume-card">
+    <header>
+        <h1>陈李芸枫 [cite: 1]</h1>
+        <div class="contact">
+            （86）178 7735 9803 | Liyunfeng.Chen25@student.xjtlu.edu.cn 
+        </div>
+    </header>
+
+    <section>
+        <h2>教育经历 [cite: 3]</h2>
+        <div class="item">
+            <div class="item-header">
+                <span>西交利物浦大学 [cite: 4]</span>
+                <span>2025.09 - 2029.06 [cite: 5]</span>
+            </div>
+            <div class="item-sub">
+                <span>理学学士 | 应用数学 [cite: 5]</span>
+                <span>GPA: 4.0/4.0 (大一上) [cite: 7]</span>
+            </div>
+            <ul>
+                <li>一等入学奖学金 [cite: 6]</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>实习经历 [cite: 8]</h2>
+        <div class="item">
+            <div class="item-header">
+                <span>德粤赑鑫私募基金 [cite: 9]</span>
+                <span>2026.01 - 2026.03 [cite: 10]</span>
+            </div>
+            <div class="item-sub">量化研究员 [cite: 10]</div>
+            <ul>
+                <li><strong>高维信号降维与本土化因子模型：</strong>深度解构国际前沿因子模型，基于A股微观流动性、壳效应等特征，运用偏最小二乘法对近40个信号进行正交化降维，有效分离多重共线性噪音。 [cite: 11]</li>
+                <li><strong>统计显著性检验与Alpha挖掘：</strong>针对中证1000成分股内上百个因子组合，构建择时策略，利用t统计检验验证信号有效性，严格界定选股因子的真实经济显著性。 [cite: 12]</li>
+                <li><strong>非线性机器学习预测：</strong>基于Python搭建回归预测框架，引入L1/L2正则化与K折交叉验证，显著提升模型方向预测准确率。 [cite: 13]</li>
+                <li><strong>模拟盘压力测试：</strong>独立完成多因子动态组合构建及十年全量历史数据回测，严格控制回撤。 [cite: 14]</li>
+            </ul>
+        </div>
+        <div class="item">
+            <div class="item-header">
+                <span>艾方资产 [cite: 15]</span>
+                <span>2026年6月 -（待入职） [cite: 16]</span>
+            </div>
+            <div class="item-sub">量化研究员 [cite: 16]</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>论文发表 [cite: 17]</h2>
+        <p>Xu, W., Gao, L., <strong>Chen, A.</strong>, et al. “PhysElite: How Far Are LLMs from Solving Olympiad-Level Physics Problems?” in <em>Proc. NeurIPS</em>, 2026. (Under review) [cite: 18, 19]</p>
+    </section>
+
+    <section>
+        <h2>项目经历 [cite: 20]</h2>
+        <div class="item">
+            <div class="item-header">基于神经算子的多资产投资组合优化研究 [cite: 29]</div>
+            <div class="item-sub">研究助理 | 指导者：马飞 [cite: 30]</div>
+            <ul>
+                <li>实现基于神经算子的求解框架，并在深度学习框架中嵌入哈密顿-雅可比-贝尔曼（HJB）方程约束。 [cite: 31]</li>
+                <li>引入均值场博弈思路，捕捉个体决策与市场整体价格反馈之间的非线性关系。 [cite: 32]</li>
+                <li>负责真实股市数据清洗与量化回测，通过夏普比率、最大回撤等指标进行系统性基准测试。 [cite: 33]</li>
+            </ul>
+        </div>
+        <div class="item">
+            <div class="item-header">人工智能辅助的中国可转债相对价值识别研究 [cite: 25]</div>
+            <div class="item-sub">研究助理 | 指导者：杨光 [cite: 26]</div>
+            <ul>
+                <li>构建风险约束型验证框架，引入交易成本、调仓频率等现实约束指标。 [cite: 27]</li>
+                <li>执行多维压力测试与稳健性分析，提升策略可解释性。 [cite: 28]</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>部分奖项 [cite: 34]</h2>
+        <ul>
+            <li><strong>物理：</strong>BPhO全球金奖 [cite: 38]、CPhO省级一等奖 [cite: 37]、北京大学物理学博士推荐信 [cite: 42]</li>
+            <li><strong>数学：</strong>2025亚太数学建模大赛中国三等奖 [cite: 36]</li>
+            <li><strong>商赛：</strong>Diamond Challenge 中国南方赛区前五强 [cite: 44]、NEC创新研究赛全国银奖 [cite: 45]</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>技能与爱好 [cite: 50]</h2>
+        <div class="skills-grid">
+            <div><strong>编程与工具：</strong><span class="tag">Python</span> <span class="tag">Pandas</span> <span class="tag">Excel</span> [cite: 51]</div>
+            <div><strong>机器学习：</strong>监督学习、无监督学习、特征工程 [cite: 52]</div>
+            <div><strong>数理基础：</strong>热力学与统计物理、多元微积分、线性代数 [cite: 53]</div>
+            <div><strong>爱好：</strong>橄榄球 [cite: 54]</div>
+        </div>
+    </section>
+</div>
+
 </body>
 </html>
